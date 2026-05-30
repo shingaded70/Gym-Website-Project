@@ -7,7 +7,7 @@ This project showcases gym programs, gallery, and membership plans in a clean si
 
 ## 🚀 Live Demo
 
-🌐 https://yourusername.github.io/gym-website/
+🌐 https://shingaded70.github.io/Gym-Website-Project/
 
 ---
 
@@ -54,12 +54,6 @@ This project was created as part of an internship assignment to demonstrate:
 * UI/UX design understanding
 * Responsive web design
 * Basic JavaScript functionality
-
----
-
-## 📸 Screenshots
-
-(Add screenshots here if needed)
 
 ---
 
